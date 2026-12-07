@@ -44,7 +44,7 @@ jobs:
         # which the Xcode 26 ictool refuses to open. Upstream uses a private
         # "xcode-27" runner; this fork uses GitHub's macos-26 image and selects
         # Xcode 27 explicitly in the first step.
-        runs-on: macos-26
+        runs-on: macos-latest
         permissions:
             contents: write
 
